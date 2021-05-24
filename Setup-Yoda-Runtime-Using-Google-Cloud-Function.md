@@ -1,4 +1,4 @@
-# Setting Up Yoda with Google Cloud Function
+Google Cloud Platform provides function executor service called "Google Cloud Function". Yoda's executor runtime can be deployed on Google Cloud Function by following this instructions.
 
 In your Google cloud platform account, go to [Cloud Functions Page](https://console.cloud.google.com/functions) and click **Create function**.
 
