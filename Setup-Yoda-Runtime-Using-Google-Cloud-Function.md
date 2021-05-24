@@ -1,58 +1,58 @@
 # Setting Up Yoda with Google Cloud Function
 
-## Creating Google Cloud Function
-
 In your Google cloud platform account, go to [Cloud Functions Page](https://console.cloud.google.com/functions) and click **Create function**.
 
-![](https://i.imgur.com/BaYqouG.png)
+<img src="https://i.imgur.com/BaYqouG.png" width=800 />
 
-### Configuration part
+## Step 1: Setup HTTP Triggers
 
 Follow the following steps:
 * Choose your **Function name** and **Region**
 * Set **Trigger type** to HTTP
 * For **Authenication**, choose Allow unauthenicated invocations
 
-![](https://i.imgur.com/FOlt2gw.png)
+<img src="https://i.imgur.com/FOlt2gw.png" width=600 />
+
+## Step 2: Configure Runtime and Environment Variables
 
 Scroll further to **VARIABLES, NETWORKING, AND ADVANCED SETTINGS** in **ADVANCED** section. We recommend using 1 GiB RAM and 12 seconds timeout.
 
-![](https://i.imgur.com/CT3HR1z.png)
+<img src="https://i.imgur.com/CT3HR1z.png" width=600 />
 
+Then, create new environment variables for the runtime below.
 
-for **ENVIRONMENT VARIABLES** section, add 2 Runtime environment variables: `MAX_EXECUTABLE` to 8192 (8 MB) and `MAX_DATA_SIZE` to 256.
+| Key | Value |
+| :-- | :-- |
+| `MAX_EXECUTABLE` | 8192 |
+| `MAX_DATA_SIZE` | 256 |
 
-![](https://i.imgur.com/hILIEcJ.png)
+<img src="https://i.imgur.com/hILIEcJ.png" width=600 />
 
-Click **next** go to the code setting.
+Click **next** to go to the code setting.
 
-### Code part
+## Step 3: Upload Runtime Source Code
 
-Follow the following steps:
-* Choose **Runtime** to `Python 3.7.`
-* Set **Entry point** to `execute`
-* Choose **Source code** to `ZIP Upload`
-* You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/google-cloud-function.zip).
-* For **Stage bucket**, if you don't have an existing stage bucket, create a new one.
-* Then click **Deploy**
+1. Choose **Runtime** to `Python 3.7.`
+2. Set **Entry point** to `execute`
+3. Choose **Source code** to `ZIP Upload`
+4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/google-cloud-function.zip).
+5. For **Stage bucket**, if you don't have an existing stage bucket, create a new one.
 
-![](https://i.imgur.com/4Xc0COh.png)
+<img src="https://i.imgur.com/4Xc0COh.png" width=800 />
 
-***
+## Step 4: Deploy the Function
 
+Click **Deploy** at the bottom of the current page. If the deployment is successful, You will see the correct symbol.
 
-If the deployment is successful, You will see the correct symbol.
+<img src="https://i.imgur.com/iGdsIio.png" width=800 />
 
-![](https://i.imgur.com/iGdsIio.png)
-
-## Test your function
+## Step 5: Test the function
 
 Let's get `Trigger URL` by clicking the function name and go to `Trigger` tab. 
 
-![](https://i.imgur.com/d0hIYtu.png)
+<img src="https://i.imgur.com/d0hIYtu.png" width=800 />
 
-
-You can test the endpoint using `curl`
+You can test the endpoint using `curl` with following command
 
 ```
 curl --location --request POST '<your_trigger_url>' \
@@ -63,7 +63,9 @@ curl --location --request POST '<your_trigger_url>' \
     "timeout": 3000
 }'
 ```
+
 The expected result should be:
+
 ```
 {
     "returncode": 0,
@@ -73,4 +75,3 @@ The expected result should be:
     "version": "google-cloud-function:1.1.2"
 }
 ```
-
