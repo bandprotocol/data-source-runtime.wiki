@@ -2,11 +2,11 @@
 
 Yoda uses an external executor to resolve requests to data sources. Currently, it supports AWS Lambda (through REST interface). In future releases, yoda will support more executors and allow you to specify multiple executors to add redundancy.
 
-## Creating Lambda Function
+## Step 1: Create Lambda Function
 
 In your AWS account, go to [AWS Lambda Page](https://ap-southeast-1.console.aws.amazon.com/lambda/home?region=ap-southeast-1#/functions) and click **Create function**.
 
-![](https://i.imgur.com/Y9GMJ3l.png)
+<img src="https://i.imgur.com/Y9GMJ3l.png" width="800" />
 
 Follow the following steps:
 - Select **Author from Scratch**
@@ -14,35 +14,52 @@ Follow the following steps:
 - Set **Runtime** to `Python 3.7`
 - For **permission**, if you don't have an existing role, create a new one.
 
-![](https://i.imgur.com/3ROjKCL.png)
+<img src="https://i.imgur.com/3ROjKCL.png" width="800" />
 
 Click **Create function**. Once everything is complete, You will see this page.
 
-![](https://i.imgur.com/wFBGAVn.png)
+<img src="https://i.imgur.com/wFBGAVn.png" width="800" />
 
-Scroll down to Function code panel and click Actions -> Upload a `.zip` file. You will need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/lambda-yoda.zip).
+## Step 2: Upload Runtime Source Code
 
-![](https://i.imgur.com/ZKPqUZN.png)
+Runtime source code for Yoda executor [can be downloaded here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/lambda-yoda.zip). Then, At Code Source section, click **Upload from** and choose **.zip file**.
 
-![](https://i.imgur.com/ehVJeVV.png)
+<img src="https://i.imgur.com/hk5G6X3.png" width="800" />
 
-Scroll down to **Environment variables** section and add 2 environment variables: `MAX_EXECUTABLE` to 8192 (8 MB) and `MAX_DATA_SIZE` to 256.
+Upload your downloaded runtime zip file.
 
-![](https://i.imgur.com/JF3QH3O.png)
+<img src="https://i.imgur.com/ehVJeVV.png" width="800" />
 
-Scroll further to **Basic Settings** and update the runtime configurations. We recommend using 512MB RAM and 12 seconds timeout.
+## Step 3: Modify Configurations
 
-![](https://i.imgur.com/n8nfIL9.png)
+Go to **Configuration** tab and select **Environment variables** section to add 2 environment variables
+
+| Key | Value |
+| :-- | :-- |
+| `MAX_EXECUTABLE` | 8192 |
+| `MAX_DATA_SIZE` | 256 |
+
+<img src="https://i.imgur.com/3LIbAgJ.png" width="800" />
+
+Nexts, go to **General Configuration** section to configure runtime. We recommend using 512MB RAM and 12 seconds timeout.
+
+<img src="https://i.imgur.com/dZueAmb.png" width="800" />
+
+## Step 4: Setup Trigger using API Gateway
 
 We will use **API Gateway** for receiving a request from our Yoda program. Let’s create a new trigger by clicking **+ Add trigger** -> **API Gateway** and follow the setup wizard to create a new API endpoint connecting to your Lambda function.
 
-![](https://i.imgur.com/nkMsAiv.png)
+<img src="https://i.imgur.com/nkMsAiv.png" width="800" />
 
-![](https://i.imgur.com/mwX0NVL.png)
+Then, click **Create an API**
 
-![](https://i.imgur.com/WJxG9Es.png)
+<img src="https://i.imgur.com/mwX0NVL.png" width="800" />
+
+<img src="https://i.imgur.com/WJxG9Es.png" width="800" />
 
 Once completed, you will see the **API endpoint** that will be used as the endpoint URL to test your Lambda function. 
+
+## Step 5: Test the Lambda
 
 You can now test the endpoint using `curl`
 
