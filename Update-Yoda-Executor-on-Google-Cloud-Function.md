@@ -10,7 +10,7 @@ Next, click **Source code** drop down and click **ZIP Upload**
 
 ![](https://i.imgur.com/mPRpnjx.png)
 
-Then, upload the new zip file and choose your existing stage bucket to store them.
+Then, upload the new zip file, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/google-cloud-function.zip), and choose your existing stage bucket to store them.
 
 ![](https://i.imgur.com/obkIHos.png)
 
