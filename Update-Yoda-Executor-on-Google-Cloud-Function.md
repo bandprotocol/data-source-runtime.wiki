@@ -1,4 +1,4 @@
-When there is new release of Yoda Executor, it is possible to modify existing AWS Lambda and update its source code. Here is the steps to update it.
+When there is new release of Yoda Executor, it is possible to modify existing Google Cloud Function and update its source code. Here is the steps to update it.
 
 ## Step 1: Edit the Function
 
