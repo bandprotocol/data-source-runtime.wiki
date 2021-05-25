@@ -2,7 +2,7 @@ When there is new release of Yoda Executor, it is possible to modify existing AW
 
 ## Step 1: Upload new Source Code
 
-This can be done by uploading new zip file to Lambda.
+This can be done by uploading new zip file to Lambda, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/lambda-yoda.zip)
 
 ![](https://i.imgur.com/1MIIxYj.png)
 
