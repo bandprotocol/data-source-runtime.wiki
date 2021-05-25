@@ -1,11 +1,17 @@
 When there is new release of Yoda Executor, it is possible to modify existing AWS Lambda and update its source code. Here is the steps to update it.
 
-## Step 1: Upload new Source Code
+## Step 1: Edit the Function
 
-This can be done by uploading new zip file to Lambda.
+This can be done by clicking **Edit** on Cloud Function. Then, click **Next** to go to "code" step.
 
-![](https://i.imgur.com/1MIIxYj.png)
+![](https://i.imgur.com/5u2Vp6x.png)
 
-![](https://i.imgur.com/H4NBvHg.png)
+Next, click **Source code** drop down and click **ZIP Upload**
 
-After clicking **Save**, it's all done. That was easy!
+![](https://i.imgur.com/mPRpnjx.png)
+
+Then, upload the new zip file and choose your existing stage bucket to store them.
+
+![](https://i.imgur.com/obkIHos.png)
+
+Finally, click **Deploy**, and that's it. That was easy!
