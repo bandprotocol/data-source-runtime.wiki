@@ -6,12 +6,18 @@ This can be done by clicking **Edit** on Cloud Function. Then, click **Next** to
 
 ![](https://i.imgur.com/5u2Vp6x.png)
 
+***
+
 Next, click **Source code** drop down and click **ZIP Upload**
 
 ![](https://i.imgur.com/mPRpnjx.png)
 
+***
+
 Then, upload the new zip file, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/google-cloud-function.zip), and choose your existing stage bucket to store them.
 
 ![](https://i.imgur.com/obkIHos.png)
+
+***
 
 Finally, click **Deploy**, and that's it. That was easy!
