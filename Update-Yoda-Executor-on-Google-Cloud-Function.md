@@ -8,7 +8,7 @@ This can be done by clicking **Edit** on Cloud Function. Then, click **Next** to
 
 ***
 
-Next, click **Source code** drop down and click **ZIP Upload**. The new version of ZIP file [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/google-cloud-function.zip).
+Next, click **Source code** drop down and click **ZIP Upload**. The new version of ZIP file [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.1/google-cloud-function.zip).
 
 ![](https://i.imgur.com/mPRpnjx.png)
 
