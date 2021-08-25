@@ -11,13 +11,11 @@ Follow the following steps:
 * Set **Trigger type** to HTTP
 * For **Authenication**, choose Allow unauthenicated invocations
 
-<img src="https://i.imgur.com/FOlt2gw.png" width=600 />
+<img src="https://i.imgur.com/lugNvbn.png" width=600 />
 
 ## Step 2: Configure Runtime and Environment Variables
 
 Scroll further to **VARIABLES, NETWORKING, AND ADVANCED SETTINGS** in **ADVANCED** section. We recommend using 1 GiB RAM and 12 seconds timeout.
-
-<img src="https://i.imgur.com/CT3HR1z.png" width=600 />
 
 Then, create new environment variables for the runtime below.
 
@@ -26,7 +24,8 @@ Then, create new environment variables for the runtime below.
 | `MAX_EXECUTABLE` | 8192 |
 | `MAX_DATA_SIZE` | 512 |
 
-<img src="https://i.imgur.com/hILIEcJ.png" width=600 />
+<img src="https://i.imgur.com/BGdYGsO.png" width=600 />
+
 
 Click **next** to go to the code setting.
 
