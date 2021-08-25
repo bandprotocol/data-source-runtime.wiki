@@ -22,7 +22,7 @@ Next, click **Source code** drop down, confirm Python 3.8, and click **ZIP Uploa
 
 Then, upload the new zip file, and choose your existing stage bucket to store them.
 
-![](https://i.imgur.com/obkIHos.png)
+![](https://i.imgur.com/5F7XnWr.png)
 
 ***
 
