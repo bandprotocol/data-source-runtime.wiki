@@ -34,7 +34,7 @@ Click **next** to go to the code setting.
 1. Choose **Runtime** to `Python 3.8`
 2. Set **Entry point** to `execute`
 3. Choose **Source code** to `ZIP Upload`
-4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/google-cloud-function.zip).
+4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.1/google-cloud-function.zip).
 5. For **Stage bucket**, if you don't have an existing stage bucket, create a new one.
 
 <img src="https://i.imgur.com/4Xc0COh.png" width=800 />
@@ -71,6 +71,6 @@ The expected result should be:
     "stdout": "Hello lambda\n",
     "stderr": "",
     "error": "",
-    "version": "google-cloud-function:1.1.2"
+    "version": "google-cloud-function:2.0.1"
 }
 ```
