@@ -20,8 +20,8 @@ This can be done by uploading new zip file to Lambda, which [can be found here](
 ![](https://i.imgur.com/H4NBvHg.png)
 
 ## Step 3: Test you endpoint
-```
-curl --location --request POST '<your_trigger_url>' \
+```shell
+curl --location --request POST '<your_api_endpoint>' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "executable": "IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoKaW1wb3J0IHN5cwoKZGVmIG1haW4oZGF0YSk6CiAgICByZXR1cm4gZGF0YQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB0cnk6CiAgICAgICAgcHJpbnQobWFpbigqc3lzLmFyZ3ZbMTpdKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludChzdHIoZSksIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICBzeXMuZXhpdCgxKQo=",
@@ -30,7 +30,7 @@ curl --location --request POST '<your_trigger_url>' \
 }'
 ```
 The expected result should be:
-```
+```json
 {
     "returncode": 0,
     "stdout": "Hello lambda\n",
