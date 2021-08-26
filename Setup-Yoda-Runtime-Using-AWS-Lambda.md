@@ -20,7 +20,7 @@ Click **Create function**. Once everything is complete, You will see this page.
 
 ## Step 2: Upload Runtime Source Code
 
-Runtime source code for Yoda executor [can be downloaded here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.0/lambda-yoda.zip). Then, At Code Source section, click **Upload from** and choose **.zip file**.
+Runtime source code for Yoda executor [can be downloaded here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.1/lambda-yoda.zip). Then, At Code Source section, click **Upload from** and choose **.zip file**.
 
 <img src="https://i.imgur.com/hk5G6X3.png" width="800" />
 
