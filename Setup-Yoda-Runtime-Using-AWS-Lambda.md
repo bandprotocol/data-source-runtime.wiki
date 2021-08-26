@@ -78,6 +78,6 @@ The expected result should be:
     "stdout": "Hello lambda\n",
     "stderr": "",
     "error": "",
-    "version": "lambda:1.1.2"
+    "version": "lambda:2.0.1"
 }
 ```
