@@ -8,7 +8,7 @@ This can be done by clicking **Edit** on Cloud Function.
 
 ***
 
-Make sure that `MAX_DATA_SIZE` is set to 512. Then, click **Next** to go to "code" step.
+Make sure that `MAX_DATA_SIZE` is set to **512**. Then, click **Next** to go to "code" step.
 
 ![](https://i.imgur.com/0n5fGL6.png)
 
