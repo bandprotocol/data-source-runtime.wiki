@@ -37,7 +37,7 @@ Click **next** to go to the code setting.
 4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.1/google-cloud-function.zip).
 5. For **Stage bucket**, if you don't have an existing stage bucket, create a new one.
 
-<img src="https://i.imgur.com/4Xc0COh.png" width=800 />
+<img src="https://i.imgur.com/PdOt47s.png" width=800 />
 
 ## Step 4: Deploy the Function
 
