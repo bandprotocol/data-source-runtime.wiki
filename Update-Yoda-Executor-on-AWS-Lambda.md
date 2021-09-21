@@ -2,9 +2,9 @@ When there is new release of Yoda Executor, it is possible to modify existing AW
 
 ## Step 1: Confirm the configuration
 
-- Python 3.8 in "Runtime settings"
+- Python 3.7 in "Runtime settings"
 
-![](https://i.imgur.com/gRfn9dd.png)
+![](https://i.imgur.com/SLTsv53.png)
 
 - 1024 MB Memory and 12 sec Timeout in "Basic settings"
 
