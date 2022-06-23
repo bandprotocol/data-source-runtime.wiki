@@ -9,7 +9,7 @@ In your AWS account, go to [AWS Lambda Page](https://ap-southeast-1.console.aws.
 Follow the following steps:
 - Select **Author from Scratch**
 - Choose your **Function name** It will be your endpoint route.
-- Set **Runtime** to `Python 3.7`
+- Set **Runtime** to `Python 3.9`
 - For **permission**, if you don't have an existing role, create a new one.
 
 <img src="https://i.imgur.com/3ROjKCL.png" width="800" />
