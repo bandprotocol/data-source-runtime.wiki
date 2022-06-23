@@ -2,9 +2,10 @@ When there is new release of Yoda Executor, it is possible to modify existing AW
 
 ## Step 1: Confirm the configuration
 
-- Python 3.7 in "Runtime settings"
+- Python 3.9 in "Runtime settings"
 
-![](https://i.imgur.com/SLTsv53.png)
+<img width="832" alt="image" src="https://user-images.githubusercontent.com/26691764/175244079-fc08ebfb-6ba4-4f55-8dab-d459b2f0e992.png">
+
 
 - 1024 MB Memory and 12 sec Timeout in "Basic settings"
 
@@ -16,11 +17,12 @@ When there is new release of Yoda Executor, it is possible to modify existing AW
 
 ## Step 2: Upload new Source Code
 
-This can be done by uploading new zip file to Lambda, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.1/lambda-yoda.zip)
+This can be done by uploading new zip file to Lambda, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/lambda-executor.zip)
 
 ![](https://i.imgur.com/1MIIxYj.png)
 
-![](https://i.imgur.com/H4NBvHg.png)
+<img width="833" alt="image" src="https://user-images.githubusercontent.com/26691764/175246603-45fb46c5-6588-484a-be76-b5c1347e4294.png">
+
 
 ## Step 3: Test you endpoint
 ```shell
@@ -39,7 +41,7 @@ The expected result should be:
     "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
     "stderr": "",
     "error": "",
-    "version": "lambda:2.0.1"
+    "version": "lambda:2.0.3"
 }
 ```
 
