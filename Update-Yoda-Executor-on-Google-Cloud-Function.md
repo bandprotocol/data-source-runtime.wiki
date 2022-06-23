@@ -14,17 +14,10 @@ Make sure that `MAX_DATA_SIZE` is set to **512**. Then, click **Next** to go to 
 
 ***
 
-Next, click **Source code** drop down, confirm Python 3.8, and click **ZIP Upload**. The new version of ZIP file [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.1/google-cloud-function.zip).
+Next, click **Source code** drop down, confirm Python 3.9, and click **ZIP Upload**. The new version of ZIP file [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/gcf-executor.zip).
 
-![](https://i.imgur.com/O8tFA4i.png)
+<img width="923" alt="image" src="https://user-images.githubusercontent.com/26691764/175247204-9a67576b-c571-4490-a93f-c5de308b5feb.png">
 
-***
-
-Then, upload the new zip file, and choose your existing stage bucket to store them.
-
-![](https://i.imgur.com/5F7XnWr.png)
-
-***
 
 Finally, test your endpoint
 ```shell
@@ -43,7 +36,7 @@ The expected result should be
     "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
     "stderr": "",
     "error": "",
-    "version": "google-cloud-function:2.0.1"
+    "version": "google-cloud-function:2.0.3"
 }
 ```
 
