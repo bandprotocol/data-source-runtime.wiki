@@ -34,7 +34,7 @@ Click **next** to go to the code setting.
 1. Choose **Runtime** to `Python 3.8`
 2. Set **Entry point** to `execute`
 3. Choose **Source code** to `ZIP Upload`
-4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.1/google-cloud-function.zip).
+4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/gcf-executor.zip).
 5. For **Stage bucket**, if you don't have an existing stage bucket, create a new one.
 
 <img src="https://i.imgur.com/PdOt47s.png" width=800 />
@@ -71,6 +71,6 @@ The expected result should be:
     "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
     "stderr": "",
     "error": "",
-    "version": "google-cloud-function:2.0.1"
+    "version": "google-cloud-function:2.0.3"
 }
 ```
