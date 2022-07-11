@@ -31,7 +31,7 @@ Click **next** to go to the code setting.
 
 ## Step 3: Upload Runtime Source Code
 
-1. Choose **Runtime** to `Python 3.8`
+1. Choose **Runtime** to `Python 3.9`
 2. Set **Entry point** to `execute`
 3. Choose **Source code** to `ZIP Upload`
 4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/gcf-executor.zip).
