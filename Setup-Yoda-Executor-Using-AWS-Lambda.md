@@ -1,4 +1,4 @@
-Yoda uses an external executor to resolve requests to data sources. Currently, it supports AWS Lambda (through REST interface). In future releases, yoda will support more executors and allow you to specify multiple executors to add redundancy.
+Yoda uses an external executor to resolve requests to data sources. Currently, it supports AWS Lambda (through REST interface). In future releases, Yoda will support more executors and allow you to specify multiple executors to add redundancy.
 
 ## Step 1: Create Lambda Function
 
@@ -48,7 +48,7 @@ Go to **Configuration** tab and select **Environment variables** section to add 
     <img src="https://i.imgur.com/bEm8FxI.png" width="800" />
 </dl>
 
-Nexts, go to **General Configuration** section to configure runtime. We recommend using 1024MB RAM and 12 seconds timeout.
+Next, go to **General Configuration** section to configure runtime. We recommend using 1024MB RAM and 12 seconds timeout.
 
 <dl>
     <img src="https://i.imgur.com/DmLXfNA.png" width="800" />
