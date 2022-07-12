@@ -4,15 +4,18 @@ Yoda uses an external executor to resolve requests to data sources. Currently, i
 
 In your AWS account, go to [AWS Lambda Page](https://ap-southeast-1.console.aws.amazon.com/lambda/home?region=ap-southeast-1#/functions) and click **Create function**.
 
-<img src="https://i.imgur.com/Y9GMJ3l.png" width="800" />
+<dl>
+  <img src="https://i.imgur.com/yaIaAsd.png" width="800"/>
+</dl>
 
 Follow the following steps:
 - Select **Author from Scratch**
 - Choose your **Function name** It will be your endpoint route.
 - Set **Runtime** to `Python 3.9`
-- For **permission**, if you don't have an existing role, create a new one.
-
-<img src="https://i.imgur.com/3ROjKCL.png" width="800" />
+- Set **Architecture** t0 `x86_64`
+- For **permission**, if you don't have an existing role, create a new one.<dl>
+    <img src="https://i.imgur.com/3ROjKCL.png" width="800" />
+</dl>
 
 Click **Create function**. Once everything is complete, You will see this page.
 
@@ -22,11 +25,15 @@ Click **Create function**. Once everything is complete, You will see this page.
 
 Runtime source code for Yoda executor [can be downloaded here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/lambda-executor.zip). Then, At Code Source section, click **Upload from** and choose **.zip file**.
 
-<img src="https://i.imgur.com/hk5G6X3.png" width="800" />
+<dl>
+    <img src="https://i.imgur.com/hk5G6X3.png" width="800" />
+</dl>
 
 Upload your downloaded runtime zip file.
 
-<img src="https://i.imgur.com/ehVJeVV.png" width="800" />
+<dl>
+    <img src="https://i.imgur.com/6vDUrE9.png" width="800" />
+</dl>
 
 ## Step 3: Modify Configurations
 
@@ -37,23 +44,36 @@ Go to **Configuration** tab and select **Environment variables** section to add 
 | `MAX_EXECUTABLE` | 8192 |
 | `MAX_DATA_SIZE` | 512 |
 
-<img src="https://i.imgur.com/bEm8FxI.png" width="800" />
+<dl>
+    <img src="https://i.imgur.com/bEm8FxI.png" width="800" />
+</dl>
 
 Nexts, go to **General Configuration** section to configure runtime. We recommend using 1024MB RAM and 12 seconds timeout.
 
-<img src="https://i.imgur.com/DanoGlO.png" width="800" />
+<dl>
+    <img src="https://i.imgur.com/DmLXfNA.png" width="800" />
+</dl>
 
 ## Step 4: Setup Trigger using API Gateway
 
 We will use **API Gateway** for receiving a request from our Yoda program. Let’s create a new trigger by clicking **+ Add trigger** -> **API Gateway** and follow the setup wizard to create a new API endpoint connecting to your Lambda function.
 
-<img src="https://i.imgur.com/nkMsAiv.png" width="800" />
+<dl>
+    <img src="https://i.imgur.com/nkMsAiv.png" width="800" />
+</dl>
 
 Then, click **Create an API**
 
-<img src="https://i.imgur.com/mwX0NVL.png" width="800" />
+<dl>
+    <img src="https://i.imgur.com/PlROAI3.png" width="800" />
+</dl>
 
-<img src="https://i.imgur.com/WJxG9Es.png" width="800" />
+After that, click **Add**
+
+<dl>
+    <img src="https://i.imgur.com/1O8KVC2.png" width="800" />
+</dl>
+
 
 Once completed, you will see the **API endpoint** that will be used as the endpoint URL to test your Lambda function. 
 
