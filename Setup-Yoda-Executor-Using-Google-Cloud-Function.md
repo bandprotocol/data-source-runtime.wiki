@@ -1,4 +1,4 @@
-Google Cloud Platform provides function executor service called "Google Cloud Function". Yoda's executor runtime can be deployed on Google Cloud Function by following this instructions.
+Google Cloud Platform provides a function executor service called "Google Cloud Function". Yoda's executor runtime can be deployed on Google Cloud Function by following this instruction.
 
 In your Google cloud platform account, go to [Cloud Functions Page](https://console.cloud.google.com/functions) and click **Create function**.
 
@@ -51,7 +51,7 @@ Let's get `Trigger URL` by clicking the function name and go to `Trigger` tab.
 
 <img src="https://i.imgur.com/d0hIYtu.png" width=800 />
 
-You can test the endpoint using `curl` with following command
+You can test the endpoint using `curl` with the following command
 
 ```
 curl --location --request POST '<your_trigger_url>' \
