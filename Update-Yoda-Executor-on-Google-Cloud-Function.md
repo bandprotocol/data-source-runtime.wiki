@@ -17,7 +17,7 @@ Then, click Next to go to "code" step.
 
 Next, click **Source code** drop down, confirm Python 3.9, and click **ZIP Upload**. The new version of ZIP file [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/gcf-executor.zip).
 
-<img width="923" alt="image" src="https://user-images.githubusercontent.com/26691764/175247204-9a67576b-c571-4490-a93f-c5de308b5feb.png">
+<img width="923" alt="image" src="https://i.imgur.com/MHLg7c3.png">
 
 
 Finally, test your endpoint
