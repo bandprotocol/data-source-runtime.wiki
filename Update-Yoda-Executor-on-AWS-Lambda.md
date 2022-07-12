@@ -1,19 +1,19 @@
-When there is new release of Yoda Executor, it is possible to modify existing AWS Lambda and update its source code. Here is the steps to update it.
+When there is a new release of Yoda Executor, it is possible to modify the existing AWS Lambda and update its source code. Here are the steps to update it.
 
 ## Step 1: Confirm the configuration
 
 - Python 3.9 in "Runtime settings"
-
-<img width="832" alt="image" src="https://user-images.githubusercontent.com/26691764/175244079-fc08ebfb-6ba4-4f55-8dab-d459b2f0e992.png">
-
-
+    <dl>
+        <img src="https://user-images.githubusercontent.com/26691764/175244079-fc08ebfb-6ba4-4f55-8dab-d459b2f0e992.png" width="800"/>
+    </dl>
 - 1024 MB Memory and 12 sec Timeout in "Basic settings"
-
-![](https://i.imgur.com/9ja0vBS.png)
-
-- MAX_DATA_SIZE **512** and MAX_EXECUTABLE 8192 in "Environment variables"
-
-![](https://i.imgur.com/BUeBwGO.png)
+    <dl>
+        <img src="https://i.imgur.com/qyTX3ju.png" width="800"/>
+    </dl>
+- Environment variables -> MAX_DATA_SIZE=512, MAX_EXECUTABLE=8192
+    <dl>
+        <img src="https://i.imgur.com/BUeBwGO.png" width="800"/>
+    </dl>
 
 ## Step 2: Upload new Source Code
 
