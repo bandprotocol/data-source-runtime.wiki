@@ -11,7 +11,7 @@ Follow the following steps:
 * Set **Trigger type** to HTTP
 * For **Authenication**, choose Allow unauthenicated invocations
 
-<img src="https://i.imgur.com/lugNvbn.png" width=600 />
+<img src="https://i.imgur.com/q74q4rQ.png" width=600 />
 
 ## Step 2: Configure Runtime and Environment Variables
 
@@ -37,13 +37,13 @@ Click **next** to go to the code setting.
 4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/gcf-executor.zip).
 5. For **Stage bucket**, if you don't have an existing stage bucket, create a new one.
 
-<img src="https://i.imgur.com/PdOt47s.png" width=800 />
+<img src="https://i.imgur.com/bI6iNZE.png" width=800 />
 
 ## Step 4: Deploy the Function
 
 Click **Deploy** at the bottom of the current page. If the deployment is successful, You will see the correct symbol.
 
-<img src="https://i.imgur.com/iGdsIio.png" width=800 />
+<img src="https://i.imgur.com/css7PVk.png" width=800 />
 
 ## Step 5: Test the function
 
