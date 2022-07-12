@@ -8,7 +8,8 @@ This can be done by clicking **Edit** on Cloud Function.
 
 ***
 
-Make sure that `MAX_DATA_SIZE` is set to **512**. Then, click **Next** to go to "code" step.
+Make sure that `MAX_EXECUTABLE` is set to **8192** and `MAX_DATA_SIZE` is set to **512**.
+Then, click Next to go to "code" step.
 
 ![](https://i.imgur.com/0n5fGL6.png)
 
@@ -32,10 +33,10 @@ curl --location --request POST '<your_trigger_url>' \
 The expected result should be
 ```json
 {
+    "err": "",
     "returncode": 0,
-    "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
     "stderr": "",
-    "error": "",
+    "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
     "version": "google-cloud-function:2.0.3"
 }
 ```
