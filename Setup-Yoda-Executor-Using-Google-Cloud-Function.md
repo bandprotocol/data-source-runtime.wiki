@@ -9,7 +9,7 @@ In your Google cloud platform account, go to [Cloud Functions Page](https://cons
 Follow the following steps:
 * Choose your **Function name** and **Region**
 * Set **Trigger type** to HTTP
-* For **Authenication**, choose Allow unauthenicated invocations
+* For **Authentication**, choose Allow unauthenticated invocations
 
 <img src="https://i.imgur.com/q74q4rQ.png" width=600 />
 
