@@ -23,7 +23,7 @@ Click **Create function**. Once everything is complete, You will see this page.
 
 ## Step 2: Upload Runtime Source Code
 
-Runtime source code for Yoda executor [can be downloaded here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/lambda-executor.zip). Then, At Code Source section, click **Upload from** and choose **.zip file**.
+Runtime source code for Yoda executor [can be downloaded here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/lambda-executor.zip). Then, At Code Source section, click **Upload from** and choose **.zip file**.
 
 <dl>
     <img src="https://i.imgur.com/hk5G6X3.png" width="800" />
@@ -98,6 +98,6 @@ The expected result should be:
     "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
     "stderr": "",
     "error": "",
-    "version": "lambda:2.0.3"
+    "version": "lambda:2.0.4"
 }
 ```
