@@ -15,7 +15,7 @@ Then, click Next to go to "code" step.
 
 ***
 
-Next, click **Source code** drop down, confirm Python 3.9, and click **ZIP Upload**. The new version of ZIP file [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/gcf-executor.zip).
+Next, click **Source code** drop down, confirm Python 3.9, and click **ZIP Upload**. The new version of ZIP file [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip).
 
 <img width="923" alt="image" src="https://i.imgur.com/MHLg7c3.png">
 
@@ -37,7 +37,7 @@ The expected result should be
     "returncode": 0,
     "stderr": "",
     "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
-    "version": "google-cloud-function:2.0.3"
+    "version": "google-cloud-function:2.0.4"
 }
 ```
 
