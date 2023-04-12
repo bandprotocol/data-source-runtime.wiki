@@ -17,7 +17,7 @@ When there is a new release of Yoda Executor, it is possible to modify the exist
 
 ## Step 2: Upload new Source Code
 
-This can be done by uploading new zip file to Lambda, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.3/lambda-executor.zip)
+This can be done by uploading new zip file to Lambda, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/lambda-executor.zip)
 
 ![](https://i.imgur.com/1MIIxYj.png)
 
