@@ -22,9 +22,9 @@ Then, create new environment variables for the runtime below.
 | Key | Value |
 | :-- | :-- |
 | `MAX_EXECUTABLE` | 8192 |
-| `MAX_DATA_SIZE` | 512 |
+| `MAX_DATA_SIZE` | 4096 |
 
-<img src="https://i.imgur.com/BGdYGsO.png" width=600 />
+<img src="https://imgur.com/1fePrrT.png" width=600 />
 
 
 Click **next** to go to the code setting.
