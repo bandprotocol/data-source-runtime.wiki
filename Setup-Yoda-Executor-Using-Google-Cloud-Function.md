@@ -11,11 +11,11 @@ Follow the following steps:
 * Set **Trigger type** to HTTP
 * For **Authentication**, choose Allow unauthenticated invocations
 
-<img src="https://i.imgur.com/q74q4rQ.png" width=600 />
+<img width="542" alt="Cloud function configuration" src="https://github.com/user-attachments/assets/e85f8849-33f1-46f8-b163-9dccc23c6fb2" />
 
 ## Step 2: Configure Runtime and Environment Variables
 
-Scroll further to **VARIABLES, NETWORKING, AND ADVANCED SETTINGS** in **ADVANCED** section. We recommend using 1 GiB RAM and 12 seconds timeout.
+Scroll further to **Runtime, build, connections and security settings** section. We recommend using 1 GiB RAM and 12 seconds timeout.
 
 Then, create new environment variables for the runtime below.
 
