@@ -11,7 +11,7 @@ This can be done by clicking **Edit** on Cloud Function.
 Make sure that `MAX_EXECUTABLE` is set to **8192** and `MAX_DATA_SIZE` is set to **512**.
 Then, click Next to go to "code" step.
 
-![](https://imgur.com/zeQ1aYZ.png)
+![](https://i.imgur.com/0n5fGL6.png)
 
 ***
 
