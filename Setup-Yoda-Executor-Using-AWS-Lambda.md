@@ -43,7 +43,7 @@ Go to **Configuration** tab and select **Environment variables** section to add 
 | Key | Value |
 | :-- | :-- |
 | `MAX_EXECUTABLE` | 8192 |
-| `MAX_DATA_SIZE` | 4096 |
+| `MAX_DATA_SIZE` | 512 |
 
 <dl>
     <img src="https://imgur.com/hCzYOgC.png" width="800" />
