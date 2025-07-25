@@ -24,7 +24,7 @@ Then, create new environment variables for the runtime below.
 | `MAX_EXECUTABLE` | 512 |
 | `MAX_DATA_SIZE` | 4096 |
 
-<img src="https://imgur.com/1fePrrT.png" width=600 />
+<img src="https://github.com/user-attachments/assets/b976e319-8d1a-42dc-aa28-2f9964cb79f3" width=600 />
 
 
 Click **next** to go to the code setting.
