@@ -12,8 +12,9 @@ Follow the following steps:
 - Select **Author from Scratch**
 - Choose your **Function name** It will be your endpoint route.
 - Set **Runtime** to `Python 3.9`
-- Set **Architecture** t0 `x86_64`
-- For **permission**, if you don't have an existing role, create a new one.<dl>
+- Set **Architecture** to `x86_64`
+- For **permission**, if you don't have an existing role, create a new one. We recommend using the role with basic Lambda permission to make sure the Yoda program has no significant privileges.
+<dl>
     <img src="https://i.imgur.com/3ROjKCL.png" width="800" />
 </dl>
 
