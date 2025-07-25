@@ -10,9 +10,9 @@ When there is a new release of Yoda Executor, it is possible to modify the exist
     <dl>
         <img src="https://i.imgur.com/qyTX3ju.png" width="800"/>
     </dl>
-- Environment variables -> MAX_DATA_SIZE=4096, MAX_EXECUTABLE=8192
+- Environment variables -> MAX_DATA_SIZE=512, MAX_EXECUTABLE=8192
     <dl>
-        <img src="https://imgur.com/hCzYOgC.png" width="800"/>
+        <img src="https://i.imgur.com/BUeBwGO.png" width="800"/>
     </dl>
 
 ## Step 2: Upload new Source Code!
