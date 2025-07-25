@@ -1,55 +1,89 @@
-Google Cloud Platform provides a function executor service called "Google Cloud Function". Yoda's executor runtime can be deployed on Google Cloud Function by following this instruction.
+Google Cloud Platform provides a serverless code execution service called **Google Cloud Function (GCF)**. Yoda's executor runtime can be deployed on GCF to enable code execution in a sandboxed environment.
 
-In your Google cloud platform account, go to [Cloud Functions Page](https://console.cloud.google.com/functions) and click **Create function**.
+> ⚠️ **Security Notice:**  
+> For security reasons, **DO NOT deploy the executor function in your main GCP project.**  
+> Instead:
+> - **Create a separate, isolated GCP project** solely for the executor. This ensures it cannot impact your production or sensitive services.  
+> - **Use a custom service account with no permissions** to run the Cloud Function. Do not use the default service account, which often has excessive permissions.
 
-<img src="https://i.imgur.com/BaYqouG.png" width=800 />
+---
 
-## Step 1: Setup HTTP Triggers
+## Step 1: Create a New Isolated GCP Project
 
-Follow the following steps:
-* Choose your **Function name** and **Region**
-* Set **Trigger type** to HTTPS
-* For **Authentication**, choose Allow unauthenticated invocations
+Before deploying the executor, set up a new GCP project to isolate the runtime from your main infrastructure.
 
-<img width="542" alt="Cloud function configuration" src="https://github.com/user-attachments/assets/e85f8849-33f1-46f8-b163-9dccc23c6fb2" />
-
-## Step 2: Configure Runtime and Environment Variables
-
-Scroll further to **Runtime, build, connections and security settings** section. We recommend using 1 GiB RAM and 12 seconds timeout.
-
-Then, create new environment variables for the runtime below.
-
-| Key | Value |
-| :-- | :-- |
-| `MAX_EXECUTABLE` | 512 |
-| `MAX_DATA_SIZE` | 4096 |
-
-<img src="https://github.com/user-attachments/assets/b976e319-8d1a-42dc-aa28-2f9964cb79f3" width=600 />
+1. Go to the [GCP Console](https://console.cloud.google.com/) and click **Create Project**.
+2. Name it clearly, e.g., `yoda-executor`.
+3. After creation, **switch into this new project**.
 
 
-Click **next** to go to the code setting.
+## Step 2: Create a No-Permission Service Account
 
-## Step 3: Upload Runtime Source Code
+1. Navigate to [IAM & Admin > Service Accounts](https://console.cloud.google.com/iam-admin/serviceaccounts).
+2. Click **Create Service Account**.
+3. Name it (e.g., `yoda-executor`) and leave all roles empty. **Do not assign any permissions**.
+4. Once created, go to the service account’s settings and:
+    - **Disable key creation** if not needed.
+    - **Restrict user access** to only essential members.
 
-1. Choose **Runtime** to `Python 3.9`
+## Step 3: Create the Cloud Function
+
+In the isolated project:
+
+1. Go to the [Cloud Functions page](https://console.cloud.google.com/functions).
+2. Click **Create Function**.
+
+<img src="https://i.imgur.com/BaYqouG.png" width="800" />
+
+### Configure Basic Settings:
+
+- **Function name**: e.g., `yoda-executor`
+- **Region**: Choose your preferred region
+- **Trigger type**: HTTPS
+- **Authentication**: Allow unauthenticated invocations
+
+<img src="https://github.com/user-attachments/assets/e85f8849-33f1-46f8-b163-9dccc23c6fb2" width="542" />
+
+## Step 4: Configure Runtime and Environment Variables
+
+Under **Runtime, build, connections and security settings**:
+
+- **Runtime Memory**: 1 GiB
+- **Timeout**: 12 seconds
+- **Service Account**: Use the custom service account created in Step 2 (not the default one)
+
+Set these environment variables:
+
+| Key             | Value |
+|----------------|-------|
+| `MAX_EXECUTABLE` | 512   |
+| `MAX_DATA_SIZE`  | 4096  |
+
+<img src="https://github.com/user-attachments/assets/b976e319-8d1a-42dc-aa28-2f9964cb79f3" width="600" />
+
+Click **Next** to proceed.
+
+## Step 5: Upload Runtime Source Code
+
+1. Set **Runtime** to `Python 3.9`
 2. Set **Entry point** to `execute`
-3. Choose **Source code** to `ZIP Upload`
-4. You need to upload [the runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip).
-5. For **Stage bucket**, if you don't have an existing stage bucket, create a new one.
+3. Set **Source code** to `ZIP Upload`
+4. Upload the [runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip)
+5. For **Stage bucket**, create one if needed
 
-<img src="https://i.imgur.com/bI6iNZE.png" width=800 />
+<img src="https://i.imgur.com/bI6iNZE.png" width="800" />
 
-## Step 4: Deploy the Function
+## Step 6: Deploy the Function
 
-Click **Deploy** at the bottom of the current page. If the deployment is successful, You will see the correct symbol.
+Click **Deploy**. Upon successful deployment, a green check will appear.
 
-<img src="https://i.imgur.com/css7PVk.png" width=800 />
+<img src="https://i.imgur.com/css7PVk.png" width="800" />
 
-## Step 5: Test the function
+## Step 7: Test the Function
 
-Let's get `Trigger URL` by clicking the function name and go to `Trigger` tab. 
+Get the **Trigger URL** from the function's **Trigger** tab.
 
-<img src="https://i.imgur.com/d0hIYtu.png" width=800 />
+<img src="https://i.imgur.com/d0hIYtu.png" width="800" />
 
 You can test the endpoint using `curl` with the following command
 
