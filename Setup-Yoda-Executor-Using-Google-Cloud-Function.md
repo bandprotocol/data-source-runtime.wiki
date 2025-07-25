@@ -21,7 +21,7 @@ Then, create new environment variables for the runtime below.
 
 | Key | Value |
 | :-- | :-- |
-| `MAX_EXECUTABLE` | 8192 |
+| `MAX_EXECUTABLE` | 512 |
 | `MAX_DATA_SIZE` | 4096 |
 
 <img src="https://imgur.com/1fePrrT.png" width=600 />
