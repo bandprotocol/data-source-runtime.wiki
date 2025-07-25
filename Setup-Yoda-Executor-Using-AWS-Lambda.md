@@ -46,7 +46,7 @@ Go to **Configuration** tab and select **Environment variables** section to add 
 | `MAX_DATA_SIZE` | 512 |
 
 <dl>
-    <img src="https://imgur.com/hCzYOgC.png" width="800" />
+    <img src="https://i.imgur.com/bEm8FxI.png" width="800" />
 </dl>
 
 Next, go to **General Configuration** section to configure runtime. We recommend using 1024MB RAM and 12 seconds timeout.
