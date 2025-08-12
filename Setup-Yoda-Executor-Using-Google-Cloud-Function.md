@@ -26,64 +26,74 @@ Before deploying the executor, set up a new GCP project to isolate the runtime f
     - **Disable key creation** if not needed.
     - **Restrict user access** to only essential members.
 
-## Step 3: Create the Cloud Function
+## Step 3: Create the Cloud Run Function
 
 In the isolated project:
 
-1. Go to the [Cloud Functions page](https://console.cloud.google.com/functions).
-2. Click **Create Function**.
+1. Go to the [Cloud Run Functions page](https://console.cloud.google.com/run?deploymentType=function).
+2. Click **Write a function**.
 
-<img src="https://i.imgur.com/BaYqouG.png" width="800" />
+<img src="https://github.com/user-attachments/assets/7ad23531-1c86-43d3-b9f8-b482f5b251f2" width="800" />
 
 ### Configure Basic Settings:
 
-- **Function name**: e.g., `yoda-executor`
+- **Type**: Function
+- **Service name**: e.g., `yoda-executor`
 - **Region**: Choose your preferred region
+- **Runtime**: Python 3.9
 - **Trigger type**: HTTPS
-- **Authentication**: Allow unauthenticated invocations
+- **Authentication**: Allow public access
+- **Billing**: Request-based
+- **Service scaling**: Auto scaling
+- **Ingress**: Depends on how you run node
 
-<img src="https://github.com/user-attachments/assets/e85f8849-33f1-46f8-b163-9dccc23c6fb2" width="542" />
+<img src="https://github.com/user-attachments/assets/da36f336-e40f-4c13-983a-ed22825fc994" width="542" />
 
-## Step 4: Configure Runtime and Environment Variables
+## Step 4: Configure Containers, Volumes, Networking, Security
 
-Under **Runtime, build, connections and security settings**:
+Under **Containers**:
 
-- **Runtime Memory**: 1 GiB
-- **Timeout**: 12 seconds
-- **Service Account**: Use the custom service account created in Step 2 (not the default one)
+- **Resources memory**: 1 GiB
+- **Request timeout**: 12 seconds
+- **Maximum concurrent requests per instance**: 1 (This is very important.)
 
 Set these environment variables:
 
-| Key             | Value |
-|----------------|-------|
+| Key              | Value |
+|------------------|-------|
 | `MAX_EXECUTABLE` | 512   |
 | `MAX_DATA_SIZE`  | 4096  |
 
-<img src="https://github.com/user-attachments/assets/b976e319-8d1a-42dc-aa28-2f9964cb79f3" width="600" />
+<img src="https://github.com/user-attachments/assets/dd7eb31a-b4a2-406c-922a-4cb7cf006680" width="600" />
 
-Click **Next** to proceed.
+Under **Secuirty**:
 
-## Step 5: Upload Runtime Source Code
+- **Service account**: Use the custom service account created in Step 2 (not the default one)
 
-1. Set **Runtime** to `Python 3.9`
-2. Set **Entry point** to `execute`
-3. Set **Source code** to `ZIP Upload`
-4. Upload the [runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip)
-5. For **Stage bucket**, create one if needed
+<img src="https://github.com/user-attachments/assets/98edb1dd-a205-4a90-ae4f-b08da565012e" width="600" />
 
-<img src="https://i.imgur.com/bI6iNZE.png" width="800" />
+Click **Create** to proceed.
 
-## Step 6: Deploy the Function
+## Step 5: Update Runtime Source Code
 
-Click **Deploy**. Upon successful deployment, a green check will appear.
+1. Download [runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip)
+2. Set **Function entry point** to `execute`
+3. Update **main.py** to the code from **runtime zip**
+3. Update **requirements.txt** to the code from **runtime zip**
 
-<img src="https://i.imgur.com/css7PVk.png" width="800" />
+<img src="https://github.com/user-attachments/assets/0f8d7fa8-0c54-4704-9073-b335b15c4114" width="800" />
+
+## Step 6: Redeploy the Function with new code
+
+Click **Save and redeploy**. Upon successful deployment, a green check will appear.
+
+<img src="https://github.com/user-attachments/assets/ee37a09c-9fd3-4b94-880a-f9eef990ab00" width="800" />
 
 ## Step 7: Test the Function
 
-Get the **Trigger URL** from the function's **Trigger** tab.
+Get the **URL** from the function.
 
-<img src="https://i.imgur.com/d0hIYtu.png" width="800" />
+<img src="https://github.com/user-attachments/assets/a2a888ac-10c8-427a-a0c0-d636cceddbe6" width="800" />
 
 You can test the endpoint using `curl` with the following command
 
