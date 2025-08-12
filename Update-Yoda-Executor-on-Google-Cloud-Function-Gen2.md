@@ -2,23 +2,17 @@ When there is new release of Yoda Executor, it is possible to modify existing Go
 
 ## Step 1: Edit the Function
 
-This can be done by clicking **Edit** on Cloud Function. 
+This can be done by clicking **Source tab** on Cloud Function. 
 
-![](https://i.imgur.com/5u2Vp6x.png)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9a4c4523-df48-4ffe-92cd-28440703b803">
 
-***
+Next, click **Edit source** and update **main.py** and **requirements.txt** by using new version of [**runtime**](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip).
 
-Make sure that `MAX_EXECUTABLE` is set to **8192** and `MAX_DATA_SIZE` is set to **512**.
-Then, click Next to go to "code" step.
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b28e520d-2eb9-4e9b-9165-698914587a52" />
 
-![](https://i.imgur.com/0n5fGL6.png)
+Then, click **Save and redeploy**
 
-***
-
-Next, click **Source code** drop down, confirm Python 3.9, and click **ZIP Upload**. The new version of ZIP file [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip).
-
-<img width="923" alt="image" src="https://i.imgur.com/MHLg7c3.png">
-
+## Step 2: Test the Function
 
 Finally, test your endpoint
 ```shell
@@ -40,5 +34,3 @@ The expected result should be
     "version": "google-cloud-function:2.0.4"
 }
 ```
-
-Finally, click **Deploy**, and that's it. That was easy!
