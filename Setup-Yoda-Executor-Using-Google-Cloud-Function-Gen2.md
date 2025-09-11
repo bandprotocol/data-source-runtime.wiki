@@ -64,7 +64,7 @@ Set these environment variables:
 | `MAX_EXECUTABLE` | 8192  |
 | `MAX_DATA_SIZE`  | 512   |
 
-<img src="https://github.com/user-attachments/assets/dd7eb31a-b4a2-406c-922a-4cb7cf006680" width="600" />
+<img src="https://github.com/user-attachments/assets/dfc63d4c-58b2-4c38-a5af-574e215e60ab" width="600" />
 
 Under **Secuirty**:
 
