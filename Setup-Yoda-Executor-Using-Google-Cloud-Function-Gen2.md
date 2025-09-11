@@ -61,8 +61,8 @@ Set these environment variables:
 
 | Key              | Value |
 |------------------|-------|
-| `MAX_EXECUTABLE` | 512   |
-| `MAX_DATA_SIZE`  | 4096  |
+| `MAX_EXECUTABLE` | 8192  |
+| `MAX_DATA_SIZE`  | 512   |
 
 <img src="https://github.com/user-attachments/assets/dd7eb31a-b4a2-406c-922a-4cb7cf006680" width="600" />
 
