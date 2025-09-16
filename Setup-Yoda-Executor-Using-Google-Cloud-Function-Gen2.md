@@ -47,7 +47,7 @@ In the isolated project:
 - **Service scaling**: Auto scaling
 - **Ingress**: Depends on how you run node
 
-<img src="https://github.com/user-attachments/assets/da36f336-e40f-4c13-983a-ed22825fc994" width="542" />
+<img src="https://github.com/user-attachments/assets/302d278f-846d-45f5-9f8e-5d05c5d6f4d5" width="542" />
 
 ## Step 4: Configure Containers, Volumes, Networking, Security
 
@@ -81,7 +81,7 @@ Click **Create** to proceed.
 3. Update **main.py** to the code from **runtime zip**
 3. Update **requirements.txt** to the code from **runtime zip**
 
-<img src="https://github.com/user-attachments/assets/0f8d7fa8-0c54-4704-9073-b335b15c4114" width="800" />
+<img src="https://github.com/user-attachments/assets/c0530112-f4dd-4d12-aff8-971e8c73404a" width="800" />
 
 ## Step 6: Redeploy the Function with new code
 
