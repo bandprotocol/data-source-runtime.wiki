@@ -4,11 +4,13 @@ When there is new release of Yoda Executor, it is possible to modify existing Go
 
 This can be done by clicking **Source tab** on Cloud Function. 
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/9a4c4523-df48-4ffe-92cd-28440703b803">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/50707770-0dba-42fa-8a7e-ceb1feb19ed6">
 
-Next, click **Edit source** and update **main.py** and **requirements.txt** by using new version of [**runtime**](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.5/gcf-executor.zip).
+Next, click **Edit source**, then
+- Update **base image** to python 3.13 (Ubuntu 22 Full)  
+- Update **main.py**, **requirements.txt** by using new version of [**runtime**](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.5/gcf-executor.zip).
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/b28e520d-2eb9-4e9b-9165-698914587a52" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2214388b-e9f7-41f8-b3e4-9e932cfc0e3a" />
 
 Then, click **Save and redeploy**
 
