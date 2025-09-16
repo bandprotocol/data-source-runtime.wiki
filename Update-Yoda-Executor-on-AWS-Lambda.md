@@ -4,15 +4,7 @@ When there is a new release of Yoda Executor, it is possible to modify the exist
 
 - Python 3.13 in "Runtime settings"
     <dl>
-        <img src="https://user-images.githubusercontent.com/26691764/175244079-fc08ebfb-6ba4-4f55-8dab-d459b2f0e992.png" width="800"/>
-    </dl>
-- 1024 MB Memory and 12 sec Timeout in "Basic settings"
-    <dl>
-        <img src="https://i.imgur.com/qyTX3ju.png" width="800"/>
-    </dl>
-- Environment variables -> MAX_DATA_SIZE=512, MAX_EXECUTABLE=8192
-    <dl>
-        <img src="https://i.imgur.com/BUeBwGO.png" width="800"/>
+        <img src="https://github.com/user-attachments/assets/f67644dc-cb1c-46d0-a21a-0a2977720a07" width="800"/>
     </dl>
 
 ## Step 2: Upload new Source Code!
