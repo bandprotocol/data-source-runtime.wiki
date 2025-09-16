@@ -6,7 +6,7 @@ This can be done by clicking **Source tab** on Cloud Function.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/9a4c4523-df48-4ffe-92cd-28440703b803">
 
-Next, click **Edit source** and update **main.py** and **requirements.txt** by using new version of [**runtime**](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip).
+Next, click **Edit source** and update **main.py** and **requirements.txt** by using new version of [**runtime**](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.5/gcf-executor.zip).
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/b28e520d-2eb9-4e9b-9165-698914587a52" />
 
@@ -31,6 +31,6 @@ The expected result should be
     "returncode": 0,
     "stderr": "",
     "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
-    "version": "google-cloud-function:2.0.4"
+    "version": "google-cloud-function:2.0.5"
 }
 ```
