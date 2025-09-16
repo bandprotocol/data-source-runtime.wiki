@@ -2,7 +2,7 @@ When there is a new release of Yoda Executor, it is possible to modify the exist
 
 ## Step 1: Confirm the configuration
 
-- Python 3.9 in "Runtime settings"
+- Python 3.13 in "Runtime settings"
     <dl>
         <img src="https://user-images.githubusercontent.com/26691764/175244079-fc08ebfb-6ba4-4f55-8dab-d459b2f0e992.png" width="800"/>
     </dl>
@@ -18,7 +18,7 @@ When there is a new release of Yoda Executor, it is possible to modify the exist
 ## Step 2: Upload new Source Code!
 
 
-This can be done by uploading new zip file to Lambda, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/lambda-executor.zip)
+This can be done by uploading new zip file to Lambda, which [can be found here](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.5/lambda-executor.zip)
 
 ![](https://i.imgur.com/1MIIxYj.png)
 
@@ -42,7 +42,7 @@ The expected result should be:
     "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
     "stderr": "",
     "error": "",
-    "version": "lambda:2.0.4"
+    "version": "lambda:2.0.5"
 }
 ```
 
