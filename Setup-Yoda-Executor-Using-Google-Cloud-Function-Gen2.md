@@ -40,7 +40,7 @@ In the isolated project:
 - **Type**: Function
 - **Service name**: e.g., `yoda-executor`
 - **Region**: Choose your preferred region
-- **Runtime**: Python 3.9
+- **Runtime**: Python 3.13
 - **Trigger type**: HTTPS
 - **Authentication**: Allow public access
 - **Billing**: Request-based
@@ -55,7 +55,7 @@ Under **Containers**:
 
 - **Resources memory**: 1 GiB
 - **Request timeout**: 12 seconds
-- **Maximum concurrent requests per instance**: 1 (This is very important.)
+- **Maximum concurrent requests per instance**: 1
 
 Set these environment variables:
 
@@ -76,7 +76,7 @@ Click **Create** to proceed.
 
 ## Step 5: Update Runtime Source Code
 
-1. Download [runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.4/gcf-executor.zip)
+1. Download [runtime zip](https://github.com/bandprotocol/data-source-runtime/releases/download/v2.0.5/gcf-executor.zip)
 2. Set **Function entry point** to `execute`
 3. Update **main.py** to the code from **runtime zip**
 3. Update **requirements.txt** to the code from **runtime zip**
@@ -115,6 +115,6 @@ The expected result should be:
     "returncode": 0,
     "stderr": "",
     "stdout": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.\n",
-    "version": "google-cloud-function:2.0.4"
+    "version": "google-cloud-function:2.0.5"
 }
 ```
